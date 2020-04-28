@@ -13,19 +13,22 @@
 ### Using Random Oversampling, the size of the minority dataset increased.
 
 Initial dataset:
+
 ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/1.JPG)
 
 Code to carry out random oversampling
+
 ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/2.JPG)
 
 Modified Dataset:
+
 ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/3.JPG)
 
 ### Changes in test size
 
 | Without Random Oversampling | test size = 0.15 (original) | test size = 10 | test size = 20 |
 | :------: | :------: | :------: | :------: |
-| | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/4.JPG) | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/6.JPG) | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/8.JPG) |
+| | https://github.com/saxena-anshit/ICP12/blob/master/ss/16.JPG | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/17.JPG) | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/18.JPG) |
 | :------: | :------: | :------: | :------: |
 | | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/5.JPG) | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/7.JPG) | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/9.JPG) |
 
