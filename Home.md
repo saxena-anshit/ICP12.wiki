@@ -36,3 +36,6 @@ Modified Dataset:
 | :------: | :------: | :------: | :------: |
 | | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/19.JPG) | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/20.JPG) | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/21.JPG) |
 | | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/11.JPG) | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/13.JPG) | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/15.JPG) |
+
+In general, we are getting higher model accuracy with random oversampling but lower test accuracy because of overfitting.
+Also, increasing the test size to 0.20 is giving better results.
