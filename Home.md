@@ -34,4 +34,5 @@ Modified Dataset:
 
 | With Random Oversampling | test size = 0.15 (original) | test size = 10 | test size = 20 |
 | :------: | :------: | :------: | :------: |
-| | 10,11 | 12,13 | 14,15 |
+| | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/19.JPG) | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/20.JPG) | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/21.JPG) |
+| | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/11.JPG) | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/13.JPG) | ![](https://github.com/saxena-anshit/ICP12/blob/master/ss/15.JPG) |
